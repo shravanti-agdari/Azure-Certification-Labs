@@ -19,4 +19,4 @@ This implementation-focused lab documents:
 
 ## Evidence
 
-The consolidated Day 7 screenshot PDF is prepared for the repository's `Lab-Evidence/` directory. Before committing it to this public repository, redact subscription identifiers, signed-in account/tenant details, IP addresses, correlation IDs and any other sensitive information. Once the reviewed PDF is uploaded as `Lab-Evidence/Day7_Azure_Storage_Evidence.pdf`, add a link to it here.
+The consolidated Day 7 screenshot PDF is uploaded in the repository: [Day 7 – Azure Storage Evidence](../../../Lab-Evidence/Day_7_Azure_Storage_Evidence.pdf).
