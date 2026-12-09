@@ -475,11 +475,11 @@ Recommended areas for further hardening:
 
 ## 12. Evidence
 
-The Day 7 evidence pack is prepared as a consolidated PDF containing the portal screenshots captured during the lab.
+The Day 7 evidence pack has been uploaded to the repository.
 
-**Repository evidence destination:** `Lab-Evidence/Day7_Azure_Storage_Evidence.pdf`
+**Evidence PDF:** [Day 7 – Azure Storage Evidence](../../../Lab-Evidence/Day_7_Azure_Storage_Evidence.pdf)
 
-Before adding the PDF to this public repository, inspect and redact any visible subscription identifiers, signed-in account or tenant details, IP addresses, correlation identifiers and other information that should not be public. Add the reviewed PDF to the path above, then link it here.
+The PDF contains the screenshots captured during the storage account, Blob Storage and Azure Files exercises. Review public evidence periodically to ensure no credentials, access keys, SAS tokens or other sensitive information are exposed.
 
 ## 13. Completion record
 
