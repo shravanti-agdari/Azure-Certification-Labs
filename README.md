@@ -1,60 +1,49 @@
 # Azure Certification Labs
 
-A hands-on learning portfolio for Microsoft Azure certifications, focused on practical exercises, portal configuration, validation, troubleshooting, and safe resource management.
+A hands-on learning portfolio for Microsoft Azure certifications, combining AZ-900 foundations, AZ-104 administration, practical exercises, validation, troubleshooting and exam preparation in one repository.
 
 ## Certification path
+1. **AZ-900 – Microsoft Azure Fundamentals:** Understand cloud concepts, Azure architecture and services, and management and governance.
+2. **AZ-104 – Microsoft Azure Administrator:** Practise identity and governance, storage, compute, networking, monitoring and maintenance.
 
-1. **AZ-900 – Microsoft Azure Fundamentals:** Build and validate practical familiarity with Azure architecture, compute, storage, networking, security, governance, and cost management.
-2. **AZ-104 – Microsoft Azure Administrator:** Practice identity and governance, storage administration, compute, virtual networking, monitoring, and maintenance.
-
-> Study sequence: Complete the AZ-900 syllabus, revision, and practice assessments before moving on to AZ-104.
+The learning plan integrates fundamentals and administrator-level practice. Completed practicals are reused as a foundation; advanced AZ-104 objectives are still covered in depth.
 
 ## Repository structure
-
 ```text
 AZ-900-Azure-Fundamentals/
-  01-Azure-Architecture/
-  02-Azure-Compute/
-  03-Azure-Storage/
-  04-Azure-Networking/
-  05-Security-and-Governance/
-  06-Cost-Management/
-
 AZ-104-Azure-Administrator/
   01-Identity-and-Governance/
   02-Storage-Administration/
   03-Azure-Compute/
   04-Virtual-Networking/
   05-Monitoring-and-Maintenance/
-
+  06-Azure-Management-Tools/
 Lab-Evidence/
 ```
 
+## Completed AZ-104 topic
+- [Azure management tools: Azure CLI, Azure PowerShell and Cloud Shell](AZ-104-Azure-Administrator/06-Azure-Management-Tools/README.md) – Day 12 practical.
+
 ## Lab documentation standard
-
-Each completed lab should record:
-
-- Objective and relevant certification skill area
+Each completed topic should record:
+- Objective and certification alignment
+- Technical explanation and simple explanation
 - Prerequisites and services used
-- Step-by-step implementation
-- Important configuration choices (never credentials or secrets)
-- Validation commands, screenshots, and observed results
-- Troubleshooting notes and lessons learned
-- Cleanup steps and cost considerations
+- Step-by-step implementation and commands
+- Configuration choices (never credentials or secrets)
+- Validation results, screenshots and observed outputs
+- Troubleshooting notes, learning outcomes and cleanup considerations
 
 ## Cost and security principles
-
-- Check the subscription, region, pricing, and Cost Analysis before creating resources.
-- Obtain approval before any activity with a potential charge.
-- Prefer free or low-cost options and reuse suitable existing resources.
-- Deallocate or remove temporary resources when finished; remember that disks, public IPs, and other retained resources may continue to incur charges.
-- Never commit passwords, access keys, tokens, subscription IDs, private IPs, public IPs, personal account details, or unredacted screenshots.
-- Restrict management access and follow least-privilege practices.
+- Check subscription, region, pricing and Cost Analysis before deploying resources.
+- Obtain explicit approval before any activity that may incur charges.
+- Prefer free or low-cost exercises and reuse suitable existing resources.
+- Remove temporary resources after verification where safe; remember that retained disks, public IPs and other resources may continue to incur charges.
+- Never commit passwords, access keys, tokens, subscription IDs, tenant IDs, personal account details or unredacted screenshots.
+- Follow least-privilege access practices.
 
 ## Evidence
-
-Store only reviewed, redacted screenshots and sanitized outputs in `Lab-Evidence/` or the relevant lab folder. Do not upload raw portal screenshots before checking them for personal and subscription information.
+Store reviewed, redacted screenshots and sanitized outputs in `Lab-Evidence/` or the relevant topic folder. Review screenshots before uploading to ensure identifiers and personal details are masked.
 
 ## Disclaimer
-
-This is an independent learning portfolio. It is not affiliated with or endorsed by Microsoft. Certification objectives and Azure services can change; consult Microsoft's current official documentation when preparing for an exam.
+This is an independent learning portfolio and is not affiliated with or endorsed by Microsoft. Verify certification objectives and service behaviour against Microsoft's current official documentation.
