@@ -55,7 +55,7 @@ SSPR lets users reset their own passwords after configured identity verification
 ## Evidence
 Upload the single redacted evidence PDF to:
 
-`Lab-Evidence/AZ104-Day13-Microsoft-Entra-ID-Evidence.pdf`
+[AZ104_Day13_Microsoft_Entra_ID_Evidence.pdf](../../../../Lab-Evidence/AZ104_Day13_Microsoft_Entra_ID_Evidence.pdf)
 
 The PDF contains the nine screenshots captured during the Day 13 portal inspection, with identifying fields masked.
 
