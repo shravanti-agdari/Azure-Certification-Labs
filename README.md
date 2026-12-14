@@ -13,6 +13,7 @@ The learning plan integrates fundamentals and administrator-level practice. Comp
 AZ-900-Azure-Fundamentals/
 AZ-104-Azure-Administrator/
   01-Identity-and-Governance/
+    Microsoft-Entra-ID-Identity-Administration/
   02-Storage-Administration/
   03-Azure-Compute/
   04-Virtual-Networking/
@@ -21,7 +22,8 @@ AZ-104-Azure-Administrator/
 Lab-Evidence/
 ```
 
-## Completed AZ-104 topic
+## Completed AZ-104 topics
+- [Identity and governance: Microsoft Entra ID users, groups, guests and licences](AZ-104-Azure-Administrator/01-Identity-and-Governance/Microsoft-Entra-ID-Identity-Administration/README.md) – Day 13.
 - [Azure management tools: Azure CLI, Azure PowerShell and Cloud Shell](AZ-104-Azure-Administrator/06-Azure-Management-Tools/README.md) – Day 12 practical.
 
 ## Lab documentation standard
