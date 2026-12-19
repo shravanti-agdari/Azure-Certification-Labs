@@ -8,4 +8,4 @@ Labs for storage accounts, data access, file shares, security, redundancy, and l
 
 ## Evidence
 
-- [Project 1 – Consolidated practical evidence (PDF)](../../../Lab-Evidence/Project_1_Secure_Azure_Storage_Solution_Evidence.pdf) – upload the supplied PDF to the linked `Lab-Evidence` path to complete the evidence record.
+- [Project 1 – Consolidated practical evidence (PDF)](../../Lab-Evidence/Project_1_Secure_Azure_Storage_Solution_Evidence.pdf) – upload the supplied PDF to the linked `Lab-Evidence` path to complete the evidence record.
