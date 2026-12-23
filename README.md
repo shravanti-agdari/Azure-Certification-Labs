@@ -25,6 +25,7 @@ Lab-Evidence/
 ## Completed AZ-104 topics
 - [Identity and governance: Microsoft Entra ID users, groups, guests and licences](AZ-104-Azure-Administrator/01-Identity-and-Governance/Microsoft-Entra-ID-Identity-Administration/README.md) – Day 13.
 - [Azure management tools: Azure CLI, Azure PowerShell and Cloud Shell](AZ-104-Azure-Administrator/06-Azure-Management-Tools/README.md) – Day 12 practical.
+- [Azure VM Administration and High Availability](AZ-104-Azure-Administrator/03-Azure-Compute/Azure-VM-Administration-and-High-Availability/README.md) – Project 2, Days 18–20.
 
 ## Lab documentation standard
 Each completed topic should record:
